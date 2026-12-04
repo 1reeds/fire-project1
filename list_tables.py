@@ -1,6 +1,6 @@
 import os
 
-data_folder = '/Users/smith/Documents/fire-project1/data/'
+data_folder = 'data/'
 
 txt_files = [f for f in os.listdir(data_folder) if f.endswith('.txt')]
 txt_files.sort()
